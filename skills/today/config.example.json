@@ -1,0 +1,16 @@
+{
+  "name": "Your name",
+  "audience": "your lead and the team",
+  "github": {"gh_user": "", "author": "your-github-login", "orgs": ["YourOrg"]},
+  "repos": ["~/code/api", "~/code/app"],
+  "worktree_globs": ["~/code/worktrees/*"],
+  "linear": {"team": ""},
+  "plane": [],
+  "hours": {"target": 7.5, "max": 8, "in_message": true},
+  "tie_breaks": ["unblocks others", "quality", "speed"],
+  "notes_files": [],
+  "merged_prs_need_deploy_check": false,
+  "time_tracking": {"tasks": "ask", "timer": "ask"},
+  "slack": {"post": "off", "channel_id": null},
+  "schedule": {"time": "11:30", "mcp_servers": [], "allowed_tools": []}
+}

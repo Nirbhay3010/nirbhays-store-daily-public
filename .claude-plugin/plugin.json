@@ -1,0 +1,5 @@
+{
+  "name": "daily",
+  "description": "Drafts your day's work plan (about 7 to 8 hours) from Linear or Plane, GitHub PRs, unpushed local work, notes and meeting notes. Nothing is posted or changed without your yes, unless you turn on automatic posting or the weekday schedule.",
+  "author": {"name": "Nirbhay"}
+}
